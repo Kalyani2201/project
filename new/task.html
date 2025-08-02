@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math Mastery for Class 10</title>
+  <link rel="stylesheet" href="task.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="container">
+    <!-- Welcome Screen -->
+    <div class="welcome-screen" id="welcomeScreen">
+      <div class="welcome-card" onclick="enterMathMastery()">
+        <h1 class="welcome-title">Welcome to Math Mastery</h1>
+        <p class="welcome-subtitle">Your Gateway to Mathematical Excellence</p>
+        <p class="clic-hint">Click to Enter 10th Class Math Mastery</p>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content" id="mainContent">
+      <!-- Header -->
+      <div class="header">
+        <h1 class="main-title">10th Class Math Mastery</h1>
+        <p class="subheading">Master CBSE Mathematics with Interactive Learning</p>
+      </div>
+
+      <!-- Tab Container -->
+      <div class="tab-container">
+        <!-- Tab Buttons -->
+        <div class="tab-buttons">
+          <button class="tab-button active" onclick="showTab('notes')">Notes & Formulas</button>
+          <button class="tab-button" onclick="showTab('practice')">Practice Questions</button>
+          <button class="tab-button" onclick="showTab('leaderboard')">Leaderboard</button>
+          <button class="tab-button" onclick="showTab('doubts')">Doubt Corner</button>
+          <button class="tab-button" onclick="showTab('resources')">Resources</button>
+          <button class="tab-button" onclick="showTab('testimonials')">Testimonials</button>
+        </div>
+
+        <!-- Tab Contents -->
+        <div class="tab-content active" id="notes">
+          <h2 class="section-title">Chapter-wise Notes and Formula Sheets</h2>
+          <div class="chapter-grid">
+             <div class="chapter-card" onclick="window.open('https://www.learncbse.in/real-numbers-cbse-notes-class-10-maths/', '_blank')">
+                <h3>Chapter 1: Real Numbers</h3>
+                <p>Euclid’s lemma, prime factorization, HCF & LCM, and irrational numbers.</p>
+            </div>
+
+            <div class="chapter-card" onclick="window.open('https://www.learncbse.in/polynomials-cbse-notes-class-10-maths/', '_blank')">
+                <h3>Chapter 2: Polynomials</h3>
+                <p>Zeros of polynomials, factor theorem, and division algorithm.</p>
+            </div>
+            <div class="chapter-card" onclick="window.open('https://www.learncbse.in/pair-of-linear-equations-in-two-variables-class-10-notes/', '_blank')">
+                <h3>Chapter 3: Pair of Linear Equations in Two Variables</h3>
+                <p>Solving two-variable equations using graphical and algebraic methods.</p>
+            </div>
+            <div class="chapter-card" onclick="window.open('https://www.learncbse.in/quadratic-equations-class-10-notes/', '_blank')">
+                <h3>Chapter 4: Quadratic Equations</h3>
+                <p>Solve quadratic equations by factorization, completing the square, and formula.</p>
+            </div>
+            <div class="chapter-card" onclick="window.open('https://www.learncbse.in/arithmetic-progressions-class-10-notes/', '_blank')">
+                <h3>Chapter 5: Arithmetic Progressions</h3>
+                <p>Understanding A.P., nth term formula, and sum of n terms with applications.</p>
+            </div>
+            <div class="chapter-card" onclick="window.open('https://onlinecalculator.guru/triangles-class-10-formulas/', '_blank')">
+                <h3>Chapter 6: Triangles</h3>
+                <p>Similarity of triangles, Pythagoras theorem, and area comparisons.</p>
+            </div>
+            <div class="chapter-card" onclick="window.open('https://www.learncbse.in/coordinate-geometry-class-10-notes/', '_blank')">
+                <h3>Chapter 7: Coordinate Geometry</h3>
+                <p>Distance, section formula, and area of triangle using coordinates.</p>
+            </div>
+            <div class="chapter-card" onclick="window.open('https://www.learncbse.in/introduction-to-trigonometry-class-10-notes/', '_blank')">
+                <h3>Chapter 8: Introduction to Trigonometry</h3>
+                <p>Trigonometric ratios, identities, and their applications.</p>
+            </div>
+            <div class="chapter-card" onclick="window.open('https://www.learncbse.in/some-applications-of-trigonometry-class-10-notes/', '_blank')">
+                <h3>Chapter 9: Some Applications of Trigonometry</h3>
+                <p>Heights and distances using trigonometric concepts.</p>
+            </div>
+            <div class="chapter-card" onclick="window.open('https://onlinecalculator.guru/circles-class-10-formulas/', '_blank')">
+                <h3>Chapter 10: Circles</h3>
+                <p>Tangents to a circle and number of tangents from an external point.</p>
+            </div>
+            <div class="chapter-card" onclick="window.open('https://www.learncbse.in/constructions-class-10-notes/', '_blank')">
+                <h3>Chapter 11: Constructions</h3>
+                <p>Division of line segments and construction of tangents to circles.</p>
+            </div>
+            <div class="chapter-card" onclick="window.open('https://www.learncbse.in/areas-related-to-circles-class-10-notes/', '_blank')">
+                <h3>Chapter 12: Areas Related to Circles</h3>
+                <p>Area and perimeter of sector and segment of a circle.</p>
+            </div>
+            <div class="chapter-card" onclick="window.open('https://onlinecalculator.guru/surface-areas-and-volumes-class-10-formulas/', '_blank')">
+                <h3>Chapter 13: Surface Areas and Volumes</h3>
+                <p>Surface area and volume of 3D figures: cube, cone, sphere, and cylinder.</p>
+            </div>
+            <div class="chapter-card" onclick="window.open('https://www.learncbse.in/statistics-class-10-notes/', '_blank')">
+                <h3>Chapter 14: Statistics</h3>
+                <p>Mean, median, mode of grouped data and cumulative frequency.</p>
+            </div>
+            <div class="chapter-card" onclick="window.open('https://www.learncbse.in/probability-class-10-notes/', '_blank')">
+                <h3>Chapter 15: Probability</h3>
+                <p>Basic concepts of probability using real-life examples and simple problems.</p>
+            </div>
+            <!-- Add remaining chapters similarly -->
+          </div>
+        </div>
+
+        <div class="tab-content" id="practice">
+          <h2 class="section-title">Practice Question Papers</h2>
+          <div class="practice-section">
+            <div class="practice-item" onclick="window.open('https://school.careers360.com/download/ebooks/cbse-class-10-mathematics-basic-previous-year-question-papers', '_blank')">
+                <h3>Sample Paper  - Complete Syllabus</h3>
+                <p>Full length practice paper covering all chapters with detailed solutions</p>
+            </div>
+
+            <!-- More practice items here -->
+          </div>
+        </div>
+
+        <div class="tab-content" id="leaderboard">
+          <h2 class="section-title">Mock Test Leaderboard</h2>
+          <table class="leaderboard-table">
+            <thead>
+              <tr>
+                <th>Rank</th><th>Student Name</th><th>Score</th><th>Test Date</th><th>Time Taken</th><th>Accuracy</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Arjun </td><td>95/100</td><td>25 Jul 2025</td><td>2h 45m</td><td>95%</td></tr>
+              <tr><td>2</td><td>Priya </td><td>92/100</td><td>27 Jul 2025</td><td>2h 54m</td><td>92%</td></tr>
+              <!-- More rows -->
+            </tbody>
+          </table>
+        </div>
+
+    <div class="tab-content" id="doubts">
+        <h2 class="section-title">Doubt Corner - Ask Your Questions</h2>
+        <form id="doubtForm" class="doubt-form" onsubmit="submitDoubt(event)">
+        
+        <!-- Student Name -->
+        <div class="form-group">
+            <label for="studentName">Student Name *</label>
+            <input type="text" id="studentName" name="studentName" placeholder="Enter your full name" required>
+        </div>
+        
+        <!-- Doubt Question -->
+        <div class="form-group">
+            <label for="doubtQuestion">Your Doubt *</label>
+            <textarea id="doubtQuestion" name="doubtQuestion" rows="5" placeholder="Type your math doubt here..." required></textarea>
+        </div>
+
+    <button type="submit" class="submit-btn">Submit Doubt</button>
+    </form>
+    </div>
+
+
+        <div class="tab-content" id="resources">
+          <h2 class="section-title">Download Resources</h2>
+          <div class="resource-item" onclick="window.open('https://r.search.yahoo.com/_ylt=Awr1Qc8uy4Vo_wEAvza7HAx.;_ylu=Y29sbwNzZzMEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1754808367/RO=10/RU=https%3a%2f%2fwww.selfstudys.com%2fupdate%2fcbse-class-10-maths-2025-quick-revision-notes-with-tricks-mnemonics-solved-examples/RK=2/RS=C66d61lob2XuYSdrTSdnKcNdvHA-', '_blank')"">
+            <h3>Tips & Tricks Guide</h3>
+            <p>Smart techniques to solve problems faster</p>
+          </div>
+        </div>
+
+        <div class="tab-content" id="testimonials">
+          <h2 class="section-title">Student Success Stories</h2>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"Math Mastery completely transformed my approach to math!"</p>
+                <p class="testimonial-author">- Ananya Reddy</p>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"I used to fear algebra, but the step-by-step videos and notes made it super easy. Now I look forward to math class!"</p>
+                <p class="testimonial-author">- Gowtham </p>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">"The mock tests helped me track my progress and gain confidence. I improved from 60% to 88% in just two months!"</p>
+                <p class="testimonial-author">- Sneha Naidu</p>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="task.js"></script>
+</body>
+</html>
